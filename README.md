@@ -17,7 +17,7 @@ Passionate and results-driven IT professional with 24 years of experience in wor
 
 ```yaml
 name: Leonardo Horikian
-background: Tech Project Leader / Senior Cloud Solutions Architect / DevOps & DevSecOps Engineer
+background: Tech Leader | Senior Cloud Solutions Architect | SRE | DevOps & DevSecOps Engineer
 located_in: Argentina, Buenos Aires
 current_job: Cloud Architect / DevOps / DevSecOps
 
