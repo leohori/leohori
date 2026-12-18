@@ -75,19 +75,6 @@ hobbies: ["Tech Articles", "Disruptive Technologies", "Movies"]
   <img src="https://skillicons.dev/icons?i=ubuntu,nginx,kafka,postgres,mysql,mongodb,python,java,bash,php,git,postman,vscode&perline=14" alt="Ubuntu, Nginx, Kafka, PostgreSQL, MySQL, MongoDB, Python, Java, Bash, PHP, Git, Postman, VS Code">
 </p>
 
-| Area | Technologies |
-| --- | --- |
-| ☁️ **Cloud** | AWS, Google Cloud, Huawei Cloud, Oracle Exadata and Exalogic |
-| 🧱 **Infrastructure as code** | Terraform, Terragrunt, OpenTofu, Ansible |
-| ☸️ **Containers & GitOps** | Kubernetes, Amazon EKS, Karpenter, Argo CD, Helm, Docker |
-| 🔐 **Security & compliance** | Security Hub, GuardDuty, Inspector, AWS Config, checkov, Trivy, gitleaks |
-| 🚀 **CI/CD** | GitHub Actions, GitLab CI, Jenkins, Bitbucket, CircleCI |
-| 📈 **Observability** | Prometheus, Grafana, Loki, CloudWatch |
-| 🗄️ **Databases & messaging** | Oracle, PostgreSQL, MySQL, MongoDB, Kafka |
-| 🐧 **Systems & web** | Linux (Red Hat, CentOS, Ubuntu), Nginx, Apache |
-| 💻 **Languages** | Python, Java, Bash, PHP, SQL and PL/SQL |
-| 🧰 **Tools** | Git, Postman, VS Code, Slack |
-
 ---
 
 ### ✍️ Blog Posts : 
