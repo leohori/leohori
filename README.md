@@ -19,7 +19,7 @@ Passionate and results-driven IT professional with 24 years of experience in wor
 name: Leonardo Horikian
 background: Tech Leader | Senior Cloud Solutions Architect | SRE | FinOps | DevOps & DevSecOps Engineer
 located_in: Argentina, Buenos Aires
-current_job: Cloud Architect / DevOps / DevSecOps
+current_job: Cloud Architect / SRE / FinOps / DevOps / DevSecOps
 
 fields_of_interests:
   [
