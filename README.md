@@ -1,6 +1,6 @@
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40">, I'm Leonardo Horikian</h1>
 
-Tech Leader | Senior Cloud Solutions Architect | SRE | DevOps & DevSecOps Engineer | AWS Certified | Terraform Certified | Kubernetes Certified | x7 Oracle Certified | Huawei Certified | SAP Certified | Ex-Oracle | Ex-Huawei
+Tech Leader | Senior Cloud Solutions Architect | SRE | FinOps | DevOps & DevSecOps Engineer | AWS Certified | Terraform Certified | Kubernetes Certified | x7 Oracle Certified | Huawei Certified | SAP Certified | Ex-Oracle | Ex-Huawei
 
 Passionate and results-driven IT professional with 24 years of experience in world-class companies. Specialized in designing secure, scalable, and innovative technology solutions to solve complex business challenges. Detail-oriented, structured, and creative, with a strong focus on efficiency, security, and continuous improvement.
 
@@ -17,12 +17,13 @@ Passionate and results-driven IT professional with 24 years of experience in wor
 
 ```yaml
 name: Leonardo Horikian
-background: Tech Leader | Senior Cloud Solutions Architect | SRE | DevOps & DevSecOps Engineer
+background: Tech Leader | Senior Cloud Solutions Architect | SRE | FinOps | DevOps & DevSecOps Engineer
 located_in: Argentina, Buenos Aires
 current_job: Cloud Architect / DevOps / DevSecOps
 
 fields_of_interests:
   [
+    "FinOps",
     "DevOps",
     "DevSecOps"
     "Development",
